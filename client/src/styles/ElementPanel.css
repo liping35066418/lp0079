@@ -1,0 +1,248 @@
+.element-panel {
+  width: 280px;
+  background: #313244;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.panel-section {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.panel-section:last-child {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #cdd6f4;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.title-icon {
+  font-size: 14px;
+}
+
+.layer-count {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 500;
+  color: #89b4fa;
+  background: rgba(137, 180, 250, 0.15);
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.element-category {
+  margin-bottom: 8px;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  color: #bac2de;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.category-header:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.category-header.expanded {
+  background: rgba(137, 180, 250, 0.1);
+  color: #cdd6f4;
+}
+
+.category-arrow {
+  font-size: 8px;
+  transition: transform 0.2s ease;
+  color: #6c7086;
+}
+
+.category-header.expanded .category-arrow {
+  transform: rotate(90deg);
+  color: #89b4fa;
+}
+
+.category-icon {
+  font-size: 14px;
+}
+
+.category-name {
+  flex: 1;
+}
+
+.category-count {
+  font-size: 11px;
+  color: #6c7086;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2px 6px;
+  border-radius: 8px;
+}
+
+.template-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  padding: 8px 4px 4px 4px;
+}
+
+.template-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  cursor: grab;
+  transition: all 0.15s ease;
+}
+
+.template-item:hover {
+  background: rgba(137, 180, 250, 0.1);
+  border-color: rgba(137, 180, 250, 0.3);
+  transform: translateY(-1px);
+}
+
+.template-item:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.template-icon {
+  font-size: 22px;
+  color: #cdd6f4;
+}
+
+.template-name {
+  font-size: 11px;
+  color: #a6adc8;
+  text-align: center;
+  font-weight: 500;
+}
+
+.layer-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+  margin-right: -12px;
+}
+
+.layer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  margin-bottom: 4px;
+  border: 1px solid transparent;
+}
+
+.layer-item:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.layer-item.selected {
+  background: rgba(137, 180, 250, 0.12);
+  border-color: rgba(137, 180, 250, 0.4);
+}
+
+.layer-item.hidden {
+  opacity: 0.5;
+}
+
+.layer-type-icon {
+  font-size: 16px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.layer-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.layer-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #cdd6f4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.layer-type {
+  font-size: 11px;
+  color: #6c7086;
+  margin-top: 2px;
+}
+
+.layer-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.layer-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  background: transparent;
+  color: #6c7086;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.layer-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #cdd6f4;
+}
+
+.layer-btn.active {
+  color: #a6e3a1;
+}
+
+.layer-btn.active.locked {
+  color: #f9e2af;
+}
+
+.layer-btn.delete:hover {
+  background: rgba(243, 139, 168, 0.15);
+  color: #f38ba8;
+}
